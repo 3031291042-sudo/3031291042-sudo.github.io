@@ -1,0 +1,1868 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+
+
+<head>
+    <meta charset="utf-8">
+    <meta name="keywords" content="64,028 条上海餐饮数据复盘：45% 的“0 元人均”与五分之一“模板评分”背后, 王昱焜,电影观后感,奇迹笨小孩,中国合伙人,创业励志,上海餐饮,数据分析,Hexo">
+    <meta name="description" content="对《上海餐饮_清洗后.xlsx》全部 64,028 行数据做一次完整复盘：为什么近半数门店人均显示 0 元？为什么五分之一的评分恰好是 7.2/7.1/7.1？剔除口径陷阱后，上海餐饮样本的真实画像是什么？">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="renderer" content="webkit|ie-stand|ie-comp">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+
+
+    <title>64,028 条上海餐饮数据复盘：45% 的“0 元人均”与五分之一“模板评分”背后 | 王昱焜的博客</title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    
+
+
+    <!-- bg-cover style     -->
+
+
+
+<link rel="stylesheet" type="text/css" href="/libs/awesome/css/all.min.css">
+<link rel="stylesheet" type="text/css" href="/libs/materialize/materialize.min.css">
+<link rel="stylesheet" type="text/css" href="/libs/aos/aos.css">
+<link rel="stylesheet" type="text/css" href="/libs/animate/animate.min.css">
+<link rel="stylesheet" type="text/css" href="/libs/lightGallery/css/lightgallery.min.css">
+<link rel="stylesheet" type="text/css" href="/css/matery.css">
+<link rel="stylesheet" type="text/css" href="/css/my.css">
+<link rel="stylesheet" type="text/css" href="/css/dark.css" media="none" onload="if(media!='all')media='all'">
+
+
+
+
+    <link rel="stylesheet" href="/libs/tocbot/tocbot.css">
+    <link rel="stylesheet" href="/css/post.css">
+
+
+
+
+    
+        <link rel="stylesheet" type="text/css" href="/css/reward.css">
+    
+
+
+
+    <script src="/libs/jquery/jquery-3.6.0.min.js"></script>
+
+<meta name="generator" content="Hexo 8.1.2"></head>
+
+
+<body>
+    <header class="navbar-fixed">
+    <nav id="headNav" class="bg-color nav-transparent">
+        <div id="navContainer" class="nav-wrapper container">
+            <div class="brand-logo">
+                <a href="/" class="waves-effect waves-light">
+                    
+                    <img src="/medias/logo.png" class="logo-img" alt="LOGO">
+                    
+                    <span class="logo-span">王昱焜的博客</span>
+                </a>
+            </div>
+            
+
+<a href="#" data-target="mobile-nav" class="sidenav-trigger button-collapse"><i class="fas fa-bars"></i></a>
+<ul class="right nav-menu">
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/" class="waves-effect waves-light">
+      
+      <i class="fas fa-home" style="zoom: 0.6;"></i>
+      
+      <span>首页</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/archives" class="waves-effect waves-light">
+      
+      <i class="fas fa-archive" style="zoom: 0.6;"></i>
+      
+      <span>归档</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/categories" class="waves-effect waves-light">
+      
+      <i class="fas fa-folder-open" style="zoom: 0.6;"></i>
+      
+      <span>分类</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/tags" class="waves-effect waves-light">
+      
+      <i class="fas fa-tags" style="zoom: 0.6;"></i>
+      
+      <span>标签</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/about" class="waves-effect waves-light">
+      
+      <i class="fas fa-user" style="zoom: 0.6;"></i>
+      
+      <span>关于</span>
+    </a>
+    
+  </li>
+  
+  <li>
+    <a href="#searchModal" class="modal-trigger waves-effect waves-light">
+      <i id="searchIcon" class="fas fa-search" title="搜索" style="zoom: 0.85;"></i>
+    </a>
+  </li>
+  <li>
+    <a href="javascript:;" class="waves-effect waves-light" onclick="switchNightMode()" title="深色/浅色模式" >
+      <i id="sum-moon-icon" class="fas fa-sun" style="zoom: 0.85;"></i>
+    </a>
+  </li>
+</ul>
+
+
+<div id="mobile-nav" class="side-nav sidenav">
+
+    <div class="mobile-head bg-color">
+        
+        <img src="/medias/logo.png" class="logo-img circle responsive-img">
+        
+        <div class="logo-name">王昱焜的博客</div>
+        <div class="logo-desc">
+            
+            记录电影观后感、创业思考与数据分析实践的个人博客
+            
+        </div>
+    </div>
+
+    <ul class="menu-list mobile-menu-list">
+        
+        <li class="m-nav-item">
+	  
+		<a href="/" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-home"></i>
+			
+			首页
+		</a>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/archives" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-archive"></i>
+			
+			归档
+		</a>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/categories" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-folder-open"></i>
+			
+			分类
+		</a>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/tags" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-tags"></i>
+			
+			标签
+		</a>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/about" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-user"></i>
+			
+			关于
+		</a>
+          
+        </li>
+        
+        
+        <li><div class="divider"></div></li>
+        <li>
+            <a href="https://github.com/3031291042-sudo" class="waves-effect waves-light" target="_blank">
+                <i class="fab fa-github-square fa-fw"></i>GitHub
+            </a>
+        </li>
+        
+    </ul>
+</div>
+
+
+        </div>
+
+        
+            <style>
+    .nav-transparent .github-corner {
+        display: none !important;
+    }
+
+    .github-corner {
+        position: absolute;
+        z-index: 10;
+        top: 0;
+        right: 0;
+        border: 0;
+        transform: scale(1.1);
+    }
+
+    .github-corner svg {
+        color: #0f9d58;
+        fill: #fff;
+        height: 64px;
+        width: 64px;
+    }
+
+    .github-corner:hover .octo-arm {
+        animation: a 0.56s ease-in-out;
+    }
+
+    .github-corner .octo-arm {
+        animation: none;
+    }
+
+    @keyframes a {
+        0%,
+        to {
+            transform: rotate(0);
+        }
+        20%,
+        60% {
+            transform: rotate(-25deg);
+        }
+        40%,
+        80% {
+            transform: rotate(10deg);
+        }
+    }
+</style>
+
+<a href="https://github.com/3031291042-sudo" class="github-corner tooltipped hide-on-med-and-down" target="_blank"
+   data-tooltip="GitHub" data-position="left" data-delay="50">
+    <svg viewBox="0 0 250 250" aria-hidden="true">
+        <path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path>
+        <path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2"
+              fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path>
+        <path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z"
+              fill="currentColor" class="octo-body"></path>
+    </svg>
+</a>
+        
+    </nav>
+
+</header>
+
+    
+
+
+
+<div class="bg-cover pd-header post-cover" style="background-image: url('/medias/banner/2.jpg')">
+    <div class="container" style="right: 0px;left: 0px;">
+        <div class="row">
+            <div class="col s12 m12 l12">
+                <div class="brand">
+                    <h1 class="description center-align post-title">64,028 条上海餐饮数据复盘：45% 的“0 元人均”与五分之一“模板评分”背后</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+<main class="post-container content">
+
+    
+    <div class="row">
+    <div id="main-content" class="col s12 m12 l9">
+        <!-- 文章内容详情 -->
+<div id="artDetail">
+    <div class="card">
+        <div class="card-content article-info">
+            <div class="row tag-cate">
+                <div class="col s7">
+                    
+                    <div class="article-tag">
+                        
+                            <a href="/tags/%E4%B8%8A%E6%B5%B7%E9%A4%90%E9%A5%AE/">
+                                <span class="chip bg-color">上海餐饮</span>
+                            </a>
+                        
+                            <a href="/tags/%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/">
+                                <span class="chip bg-color">数据分析</span>
+                            </a>
+                        
+                            <a href="/tags/%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97/">
+                                <span class="chip bg-color">数据清洗</span>
+                            </a>
+                        
+                            <a href="/tags/Excel/">
+                                <span class="chip bg-color">Excel</span>
+                            </a>
+                        
+                            <a href="/tags/%E6%B6%88%E8%B4%B9%E6%B4%9E%E5%AF%9F/">
+                                <span class="chip bg-color">消费洞察</span>
+                            </a>
+                        
+                    </div>
+                    
+                </div>
+                <div class="col s5 right-align">
+                    
+                    <div class="post-cate">
+                        <i class="fas fa-bookmark fa-fw icon-category"></i>
+                        
+                            <a href="/categories/%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/" class="post-category">
+                                数据分析
+                            </a>
+                        
+                    </div>
+                    
+                </div>
+            </div>
+
+            <div class="post-info">
+                
+                <div class="post-date info-break-policy">
+                    <i class="far fa-calendar-minus fa-fw"></i>发布日期:&nbsp;&nbsp;
+                    2026-12-26
+                </div>
+                
+
+                
+
+                
+
+                
+
+                
+            </div>
+        </div>
+        <hr class="clearfix">
+
+        
+
+        
+
+        <div class="card-content article-card-content">
+            <div id="articleContent">
+                <p>拿到《上海餐饮_清洗后.xlsx》这份表格时，我第一反应是：既然文件名里已经写了“清洗后”，那是不是直接求均值、排个行政区榜单、再挑几家高分店推荐就完事了？</p>
+<p>真的把 64,028 行数据逐列算了一遍之后，我发现事情远没这么简单。<strong>这份表确实没有空单元格、没有负数、也没有九列完全相同的重复行，但它里面藏着几处非常典型的“口径陷阱”</strong>——如果不先弄清楚就往下算，最后得出的结论会偏得很离谱。</p>
+<p>这篇文章就完整记录我的分析过程和发现。所有数字都基于唯一工作表 <code>Sheet1</code> 的 <code>A1:I64029</code> 区域（第 1 行表头 + 64,028 行数据）全量计算，原文件只读、未做任何修改。</p>
+<h2 id="一、先认识这份数据：9-个字段里少了什么？"><a href="#一、先认识这份数据：9-个字段里少了什么？" class="headerlink" title="一、先认识这份数据：9 个字段里少了什么？"></a>一、先认识这份数据：9 个字段里少了什么？</h2><p>原表一共 9 个字段、64,028 行记录：</p>
+<table>
+<thead>
+<tr>
+<th>字段名</th>
+<th>数据类型</th>
+<th>缺失数</th>
+<th>取值范围 &#x2F; 不同取值数</th>
+<th>口径与注意事项</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>类别</td>
+<td>文本</td>
+<td>0</td>
+<td>28 类</td>
+<td>部分标签疑似仅保留末 2 字（如“啡厅”“本菜”）</td>
+</tr>
+<tr>
+<td>行政区</td>
+<td>文本</td>
+<td>0</td>
+<td>17 个标签</td>
+<td>含旧区名“卢湾区”“闸北区”；奉贤仅 11 条、金山仅 10 条，无崇明</td>
+</tr>
+<tr>
+<td>点评数</td>
+<td>整数</td>
+<td>0</td>
+<td>0～38,643</td>
+<td>0 点评记录 12,189 条（占 19.04%）</td>
+</tr>
+<tr>
+<td>口味</td>
+<td>数值（1 位小数）</td>
+<td>0</td>
+<td>4.0～9.4</td>
+<td>区间符合 10 分制（推断）；众数 7.2 占 26.62%</td>
+</tr>
+<tr>
+<td>环境</td>
+<td>数值（1 位小数）</td>
+<td>0</td>
+<td>4.3～9.4</td>
+<td>众数 7.1 占 26.52%</td>
+</tr>
+<tr>
+<td>服务</td>
+<td>数值（1 位小数）</td>
+<td>0</td>
+<td>4.2～9.5</td>
+<td>与口味、环境评分高度相关</td>
+</tr>
+<tr>
+<td>人均消费</td>
+<td>整数</td>
+<td>0</td>
+<td>0～6,309</td>
+<td>0 值高达 45.55%，大概率为缺失占位而非免费</td>
+</tr>
+<tr>
+<td>Lng</td>
+<td>数值</td>
+<td>0</td>
+<td>120.8796299～121.9678597</td>
+<td>经度；约 44.43% 记录与其他记录共用精确坐标</td>
+</tr>
+<tr>
+<td>Lat</td>
+<td>数值</td>
+<td>0</td>
+<td>30.71299027～31.77008874</td>
+<td>纬度</td>
+</tr>
+</tbody></table>
+<p>在开始看结论前，先记住<strong>原表没有的东西</strong>——这直接决定了哪些话能说、哪些话不能说：</p>
+<ul>
+<li><strong>没有餐厅店名、详细地址、商圈或街道字段</strong>：所以下文绝不编造“某某餐厅”的店名，涉及具体样本一律用 Excel 原始行号（含表头计行，<code>A2</code> 是第 2 行）定位，保证任何人打开原表都能逐格核验。</li>
+<li><strong>没有总体星级&#x2F;综合评分字段</strong>：文中提到的“三项均值”是由我派生计算的 <code>(口味 + 环境 + 服务) / 3</code>，不是原表自带字段。</li>
+<li><strong>没有采集日期字段</strong>：虽然区名里混着早已撤销的“卢湾区”“闸北区”，也只能说明标签口径混杂或较旧，不能据此精确断定数据采集年份，更做不了时间趋势分析。</li>
+</ul>
+<h2 id="二、最大的两个坑：“0-元人均”和“模板评分”"><a href="#二、最大的两个坑：“0-元人均”和“模板评分”" class="headerlink" title="二、最大的两个坑：“0 元人均”和“模板评分”"></a>二、最大的两个坑：“0 元人均”和“模板评分”</h2><h3 id="1-45-55-的“0-元人均”，不是上海吃饭不要钱"><a href="#1-45-55-的“0-元人均”，不是上海吃饭不要钱" class="headerlink" title="1. 45.55% 的“0 元人均”，不是上海吃饭不要钱"></a>1. 45.55% 的“0 元人均”，不是上海吃饭不要钱</h3><p>全表 <code>人均消费 = 0</code> 的记录有 <strong>29,166 条，占比 45.55%</strong>；只有 <strong>34,862 条（54.45%）</strong> 的人均消费大于 0。</p>
+<p>那这 2.9 万多条 0 元记录真的是免费就餐吗？看它们的点评数就明白了：在 29,166 条 0 元记录里，点评数为 0 的有 11,622 条，点评数为 1～9 条的有 14,312 条，两者加起来占 <strong>88.91%</strong>；而点评数达到 50 条以上、人均却是 0 的，只有区区 <strong>138 条</strong>。</p>
+<p>这个分布说明：<strong><code>人均消费 = 0</code> 极大概率是当初没抓到人均价格时填进去的占位值</strong>，而不是真实消费为零。一旦把 0 当真实价格混进去求平均，结论立刻被拉偏：</p>
+<ul>
+<li>全量（含 0 元）算出来的人均均值只有 <strong>38.77 元</strong>，中位数低到 <strong>15 元</strong>；</li>
+<li>只看 <code>人均消费 &gt; 0</code> 的记录，均值是 <strong>71.21 元</strong>，中位数是 <strong>45 元</strong>——中位数直接差了三倍。</li>
+</ul>
+<h3 id="2-每-5-条评分里，就有-1-条是同一个“标准模板分”"><a href="#2-每-5-条评分里，就有-1-条是同一个“标准模板分”" class="headerlink" title="2. 每 5 条评分里，就有 1 条是同一个“标准模板分”"></a>2. 每 5 条评分里，就有 1 条是同一个“标准模板分”</h3><p>再看评分字段，全表 <code>口味 = 7.2、环境 = 7.1、服务 = 7.1</code> 这三项精确同时成立的记录，竟然有 <strong>13,026 条，占全部数据的 20.34%</strong>。</p>
+<p>更关键的是，全表 <strong>12,189 条零点评记录</strong>中，有 <strong>12,135 条（99.56%）</strong> 恰好都是 <code>(7.2, 7.1, 7.1)</code>！此外还有 891 条有点评的记录也落在这个组合上（无法逐条区分是巧合还是填充）。</p>
+<p>这就是典型的“默认初始分&#x2F;占位分”特征。它直接抬高了评分的众数：口味众数 7.2 单独占了全表的 <strong>26.62%</strong>（17,044 条），环境众数 7.1 占了 <strong>26.52%</strong>（16,980 条），连全表“三项均值”的中位数都被卡在了 <code>7.1333</code> 这个尴尬的循环小数上。</p>
+<p>把这两层口径放在一起做敏感性对照，差异一目了然：</p>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>样本口径</th>
+<th align="right">样本量</th>
+<th align="right">均值</th>
+<th align="right">中位数</th>
+<th align="right">P25</th>
+<th align="right">P75</th>
+<th align="right">P90</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>人均消费</td>
+<td>全量（含 0）</td>
+<td align="right">64,028</td>
+<td align="right">38.77</td>
+<td align="right">15</td>
+<td align="right">0</td>
+<td align="right">50</td>
+<td align="right">100</td>
+</tr>
+<tr>
+<td>人均消费</td>
+<td>仅人均消费 &gt; 0</td>
+<td align="right">34,862</td>
+<td align="right">71.21</td>
+<td align="right">45</td>
+<td align="right">24</td>
+<td align="right">85</td>
+<td align="right">136</td>
+</tr>
+<tr>
+<td>三项均值</td>
+<td>全量（含默认分）</td>
+<td align="right">64,028</td>
+<td align="right">7.3382</td>
+<td align="right">7.1333</td>
+<td align="right">7.0333</td>
+<td align="right">7.5333</td>
+<td align="right">8.1333</td>
+</tr>
+<tr>
+<td>三项均值</td>
+<td>剔除 (7.2,7.1,7.1)</td>
+<td align="right">51,002</td>
+<td align="right">7.3905</td>
+<td align="right">7.2667</td>
+<td align="right">7.0000</td>
+<td align="right">7.6667</td>
+<td align="right">8.2667</td>
+</tr>
+<tr>
+<td>口味</td>
+<td>剔除 (7.2,7.1,7.1)</td>
+<td align="right">51,002</td>
+<td align="right">7.4229</td>
+<td align="right">7.3</td>
+<td align="right">7.0</td>
+<td align="right">7.7</td>
+<td align="right">8.3</td>
+</tr>
+<tr>
+<td>环境</td>
+<td>剔除 (7.2,7.1,7.1)</td>
+<td align="right">51,002</td>
+<td align="right">7.3745</td>
+<td align="right">7.2</td>
+<td align="right">6.9</td>
+<td align="right">7.7</td>
+<td align="right">8.3</td>
+</tr>
+<tr>
+<td>服务</td>
+<td>剔除 (7.2,7.1,7.1)</td>
+<td align="right">51,002</td>
+<td align="right">7.3742</td>
+<td align="right">7.3</td>
+<td align="right">7.0</td>
+<td align="right">7.7</td>
+<td align="right">8.3</td>
+</tr>
+</tbody></table>
+<p><em>表注：分位数采用线性插值口径（同 Excel <code>PERCENTILE.INC</code>）；三项均值为四舍五入保留 4 位小数；人均消费单位按“元&#x2F;人”理解（原表未写明货币单位）。</em></p>
+<p><strong>小结</strong>：剔除默认评分组合后（剩余 51,002 条），三项均值均值从 7.3382 升到 <strong>7.3905</strong>、中位数从 7.1333 升到 <strong>7.2667</strong>。分差虽然只有零点几分，但它提醒我们：样本里约五分之一的“评分”根本不是消费者一条条评出来的，拿它直接给行政区、菜系排“谁最好吃”，必须先说明口径。</p>
+<h2 id="三、价格结构：正人均中位数-45-元，八成百元以内"><a href="#三、价格结构：正人均中位数-45-元，八成百元以内" class="headerlink" title="三、价格结构：正人均中位数 45 元，八成百元以内"></a>三、价格结构：正人均中位数 45 元，八成百元以内</h2><p>在 34,862 条 <code>人均消费 &gt; 0</code> 的有效价格记录中：</p>
+<ul>
+<li><strong>中位数只有 45 元</strong>，P25 是 24 元，P75 是 85 元，P90 是 136 元，P95 是 191 元；</li>
+<li><strong>81.98%（28,581 条）的正人均消费不超过 100 元</strong>；</li>
+<li>人均消费超过 500 元的有 305 条，超过 1,000 元的只有 64 条，超过 2,000 元的只有 14 条；</li>
+<li>最高的一条人均消费达到 <strong>6,309 元</strong>（Excel 第 <strong>41542</strong> 行，类别为原表标签“湾菜”，长宁区，点评 49 条，口味&#x2F;环境&#x2F;服务均为 7.6）——你看，人均 6 千多，三项评分也就 7.6，远谈不上“越贵越好吃”。</li>
+</ul>
+<p>热度方面同样是极度的“金字塔”结构：点评数中位数只有 <strong>13 条</strong>（均值 308.70 条，标准差高达 1,206.51），点评数 <code>&lt;10</code> 的店铺占了 <strong>46.18%</strong>（29,569 条），而点评数 <code>≥500</code> 的头部记录只占 <strong>11.92%</strong>（7,634 条），最高的一条（第 <strong>19257</strong> 行，黄浦区、川菜）点评数高达 <strong>38,643 条</strong>，人均却只要 <strong>67 元</strong>、口味 7.4——<strong>超高人气与超高客单价从来不是一回事。</strong></p>
+<h2 id="四、行政区对比：样本最多的不是黄浦，均值高的中位数未必高"><a href="#四、行政区对比：样本最多的不是黄浦，均值高的中位数未必高" class="headerlink" title="四、行政区对比：样本最多的不是黄浦，均值高的中位数未必高"></a>四、行政区对比：样本最多的不是黄浦，均值高的中位数未必高</h2><p>下表按记录数从高到低排列原表 17 个行政区标签。为了稳健，人均消费只统计 <code>人均消费 &gt; 0</code> 的部分，同时列出均值和中位数，三项评分均值保留了默认分（方便和原始口径对照）：</p>
+<table>
+<thead>
+<tr>
+<th>行政区（原值）</th>
+<th align="right">记录数</th>
+<th align="right">占比（%）</th>
+<th align="right">人均均值（仅&gt;0）</th>
+<th align="right">人均中位数（仅&gt;0）</th>
+<th align="right">三项评分均值（含默认分）</th>
+<th align="right">平均点评数</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>浦东新区</td>
+<td align="right">9,244</td>
+<td align="right">14.44</td>
+<td align="right">76.58</td>
+<td align="right">56</td>
+<td align="right">7.4162</td>
+<td align="right">365.0</td>
+</tr>
+<tr>
+<td>闵行区</td>
+<td align="right">6,792</td>
+<td align="right">10.61</td>
+<td align="right">70.48</td>
+<td align="right">53</td>
+<td align="right">7.3509</td>
+<td align="right">220.6</td>
+</tr>
+<tr>
+<td>松江区</td>
+<td align="right">5,250</td>
+<td align="right">8.20</td>
+<td align="right">51.38</td>
+<td align="right">39</td>
+<td align="right">7.2364</td>
+<td align="right">68.6</td>
+</tr>
+<tr>
+<td>宝山区</td>
+<td align="right">5,061</td>
+<td align="right">7.90</td>
+<td align="right">55.47</td>
+<td align="right">45</td>
+<td align="right">7.2603</td>
+<td align="right">157.6</td>
+</tr>
+<tr>
+<td>嘉定区</td>
+<td align="right">4,916</td>
+<td align="right">7.68</td>
+<td align="right">55.22</td>
+<td align="right">40</td>
+<td align="right">7.2385</td>
+<td align="right">103.0</td>
+</tr>
+<tr>
+<td>徐汇区</td>
+<td align="right">4,491</td>
+<td align="right">7.01</td>
+<td align="right">80.14</td>
+<td align="right">44</td>
+<td align="right">7.4087</td>
+<td align="right">490.7</td>
+</tr>
+<tr>
+<td>杨浦区</td>
+<td align="right">4,068</td>
+<td align="right">6.35</td>
+<td align="right">57.85</td>
+<td align="right">41</td>
+<td align="right">7.3588</td>
+<td align="right">335.1</td>
+</tr>
+<tr>
+<td>普陀区</td>
+<td align="right">3,799</td>
+<td align="right">5.93</td>
+<td align="right">59.31</td>
+<td align="right">39</td>
+<td align="right">7.2841</td>
+<td align="right">295.9</td>
+</tr>
+<tr>
+<td>长宁区</td>
+<td align="right">3,698</td>
+<td align="right">5.78</td>
+<td align="right">96.60</td>
+<td align="right">50</td>
+<td align="right">7.4293</td>
+<td align="right">434.1</td>
+</tr>
+<tr>
+<td>青浦区</td>
+<td align="right">3,144</td>
+<td align="right">4.91</td>
+<td align="right">54.77</td>
+<td align="right">43</td>
+<td align="right">7.1872</td>
+<td align="right">41.4</td>
+</tr>
+<tr>
+<td>闸北区</td>
+<td align="right">3,122</td>
+<td align="right">4.88</td>
+<td align="right">57.36</td>
+<td align="right">36</td>
+<td align="right">7.3092</td>
+<td align="right">291.7</td>
+</tr>
+<tr>
+<td>黄浦区</td>
+<td align="right">2,946</td>
+<td align="right">4.60</td>
+<td align="right">98.37</td>
+<td align="right">38</td>
+<td align="right">7.3525</td>
+<td align="right">690.0</td>
+</tr>
+<tr>
+<td>虹口区</td>
+<td align="right">2,878</td>
+<td align="right">4.49</td>
+<td align="right">62.30</td>
+<td align="right">36</td>
+<td align="right">7.2870</td>
+<td align="right">312.9</td>
+</tr>
+<tr>
+<td>静安区</td>
+<td align="right">2,477</td>
+<td align="right">3.87</td>
+<td align="right">91.13</td>
+<td align="right">50</td>
+<td align="right">7.5131</td>
+<td align="right">607.9</td>
+</tr>
+<tr>
+<td>卢湾区</td>
+<td align="right">2,121</td>
+<td align="right">3.31</td>
+<td align="right">95.60</td>
+<td align="right">50.5</td>
+<td align="right">7.4905</td>
+<td align="right">684.6</td>
+</tr>
+<tr>
+<td>奉贤区</td>
+<td align="right">11</td>
+<td align="right">0.02</td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">7.1576</td>
+<td align="right">3.1</td>
+</tr>
+<tr>
+<td>金山区</td>
+<td align="right">10</td>
+<td align="right">0.02</td>
+<td align="right">102.50</td>
+<td align="right">102.5</td>
+<td align="right">7.0533</td>
+<td align="right">58.9</td>
+</tr>
+</tbody></table>
+<p><img src="/images/shanghai-district-price.svg" alt="15 个主要行政区人均消费均值与中位数对比"></p>
+<p>从这张图和表里，能读出三个很有意思的现象：</p>
+<ol>
+<li><strong>记录数分布极不均匀，不能拿样本量当真实门店市占率。</strong> 浦东（9,244 条）和闵行（6,792 条）合计占了四分之一（25.05%）；奉贤只有 11 条、金山只有 10 条（这 11 条奉贤记录人均还全是 0），崇明区完全缺失。这显然不是按各区真实餐饮门店比例抽样的结果。</li>
+<li><strong>中心城区“热度密度”远高于“记录密度”，且均值容易被高端店拉高。</strong> 黄浦记录数只排第 12，平均点评数却是全表第一（690.0 条），卢湾（684.6）和静安（607.9）紧随其后。但看消费，黄浦人均均值高达 <strong>98.37 元</strong>（主要区标签第一），中位数却只有 <strong>38 元</strong>；徐汇均值 <strong>80.14 元</strong>、中位数也只有 <strong>44 元</strong>。相比之下浦东（中位数 56 元）、闵行（53 元）、长宁&#x2F;静安（50 元）的“典型人均”反而更高。<strong>所以做区域对比，中位数真的比均值靠谱。</strong></li>
+<li><strong>区域评分排名必须考虑“默认分填充率”。</strong> 静安三项评分均值 7.5131 看起来比松江的 7.2364 高不少，但松江零点评记录占比高达 <strong>30.06%</strong>（1,578&#x2F;5,250），而静安只有 <strong>12.88%</strong>（319&#x2F;2,477）。松江有更大比例记录背着 <code>(7.2, 7.1, 7.1)</code> 附近的默认分，这绝不能简单解读成“松江餐饮比静安难吃”。另外“卢湾+黄浦”“闸北+静安”并存，做现代区划统计前也得先决定是否合并旧区名。</li>
+</ol>
+<h2 id="五、品类分布：快餐甜点撑起近三成，“截断标签”暴露清洗痕迹"><a href="#五、品类分布：快餐甜点撑起近三成，“截断标签”暴露清洗痕迹" class="headerlink" title="五、品类分布：快餐甜点撑起近三成，“截断标签”暴露清洗痕迹"></a>五、品类分布：快餐甜点撑起近三成，“截断标签”暴露清洗痕迹</h2><p>原表 28 个类别里，前 10 大类别合计占了 <strong>79.81%</strong> 的记录，头部集中度很高：</p>
+<table>
+<thead>
+<tr>
+<th align="right">排名</th>
+<th>类别（原值）</th>
+<th align="right">记录数</th>
+<th align="right">占比（%）</th>
+<th align="right">人均消费均值（仅&gt;0）</th>
+<th align="right">人均中位数（仅&gt;0）</th>
+<th align="right">三项评分均值（含默认分）</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">1</td>
+<td>快餐</td>
+<td align="right">10,744</td>
+<td align="right">16.78</td>
+<td align="right">24.72</td>
+<td align="right">21</td>
+<td align="right">7.2283</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td>甜点</td>
+<td align="right">8,115</td>
+<td align="right">12.67</td>
+<td align="right">33.79</td>
+<td align="right">20</td>
+<td align="right">7.3706</td>
+</tr>
+<tr>
+<td align="right">3</td>
+<td>美食</td>
+<td align="right">6,290</td>
+<td align="right">9.82</td>
+<td align="right">78.84</td>
+<td align="right">44</td>
+<td align="right">7.1865</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td>浙菜</td>
+<td align="right">5,615</td>
+<td align="right">8.77</td>
+<td align="right">98.96</td>
+<td align="right">77</td>
+<td align="right">7.2516</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td>啡厅</td>
+<td align="right">3,900</td>
+<td align="right">6.09</td>
+<td align="right">45.34</td>
+<td align="right">39</td>
+<td align="right">7.4858</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td>川菜</td>
+<td align="right">3,868</td>
+<td align="right">6.04</td>
+<td align="right">61.59</td>
+<td align="right">58</td>
+<td align="right">7.2296</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td>西餐</td>
+<td align="right">3,762</td>
+<td align="right">5.88</td>
+<td align="right">113.13</td>
+<td align="right">71</td>
+<td align="right">7.6145</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td>火锅</td>
+<td align="right">3,505</td>
+<td align="right">5.47</td>
+<td align="right">103.51</td>
+<td align="right">94</td>
+<td align="right">7.5727</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td>烧烤</td>
+<td align="right">3,061</td>
+<td align="right">4.78</td>
+<td align="right">76.90</td>
+<td align="right">66</td>
+<td align="right">7.2728</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td>本菜</td>
+<td align="right">2,241</td>
+<td align="right">3.50</td>
+<td align="right">165.26</td>
+<td align="right">112</td>
+<td align="right">7.7292</td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td>粤菜</td>
+<td align="right">2,017</td>
+<td align="right">3.15</td>
+<td align="right">128.96</td>
+<td align="right">81</td>
+<td align="right">7.3949</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td>海鲜</td>
+<td align="right">1,859</td>
+<td align="right">2.90</td>
+<td align="right">123.64</td>
+<td align="right">107</td>
+<td align="right">7.3243</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td>湘菜</td>
+<td align="right">1,738</td>
+<td align="right">2.71</td>
+<td align="right">56.76</td>
+<td align="right">55</td>
+<td align="right">7.1632</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td>北菜</td>
+<td align="right">1,372</td>
+<td align="right">2.14</td>
+<td align="right">49.09</td>
+<td align="right">47</td>
+<td align="right">7.1871</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td>龙虾</td>
+<td align="right">1,250</td>
+<td align="right">1.95</td>
+<td align="right">92.46</td>
+<td align="right">89</td>
+<td align="right">7.1832</td>
+</tr>
+</tbody></table>
+<p>这里有三个值得写的细节：</p>
+<ul>
+<li><strong>快餐 + 甜点就占了 29.45%</strong>，符合点评平台上“高频、轻决策、连锁化”业态更容易积累线上门店信息的直觉（注意这只是样本结构，不能直接当全上海线下业态占比）。</li>
+<li><strong>品类间客单价差距悬殊。</strong> 在样本量足够的类别中，<code>快餐</code> 正人均均值只要 <strong>24.72 元</strong>，<code>甜点</code> 均值 33.79 元（中位数才 20 元）；而排在记录数前 15 之外的 <code>蟹宴</code>（共 577 条）正人均均值高达 <strong>241.32 元</strong>（中位数 180 元），<code>本菜</code> 均值 165.26 元（中位数 112 元）。</li>
+<li><strong>类别字段有明显的“末 2 字截断”痕迹。</strong> <code>啡厅</code>（大概率是“咖啡厅”）、<code>本菜</code>（疑似“日本菜”）、<code>北菜</code>（疑似“西北菜”）、<code>助餐</code>（“自助餐”）、<code>亚菜</code>（“东南亚菜”）、<code>疆菜</code>、<code>湾菜</code>、<code>午茶</code>……看起来像上游清洗脚本统一截取了字符串的最后两个字。其中有些还能猜，有些根本没法唯一还原（比如 <code>西菜</code> 可能是“江西菜”也可能是“广西菜”）。<strong>这张表里我全部保留原值、绝不擅自改名合并</strong>，这也是数据分析里很重要的一条职业操守：不确定的映射宁可标注存疑，也不要为了让图好看而编。</li>
+<li>如果剔除默认分、只看记录数 ≥500 的类别，三项均值较高的有 <code>本菜</code>（7.8477）、<code>西餐</code>（7.6990）、<code>火锅</code>（7.6672）、<code>料理</code>（7.5641）、<code>啡厅</code>（7.5488）。至于只有一百来条记录的小众标签，不建议直接宣布“全上海评分第一”。</li>
+</ul>
+<h2 id="六、评分、价格与热度：相关性到底有多大？"><a href="#六、评分、价格与热度：相关性到底有多大？" class="headerlink" title="六、评分、价格与热度：相关性到底有多大？"></a>六、评分、价格与热度：相关性到底有多大？</h2><p>很多人开店或做消费研究都爱问：贵一点是不是评分就高？点评多是不是评分就高？用相关系数说话：</p>
+<ul>
+<li><strong>三项评分内部高度同向</strong>：口味与环境、口味与服务、环境与服务的 Pearson 相关系数分别为 <strong>0.8589、0.9083、0.9196</strong>。它们很大程度上反映的是同一个“整体体验好不好”，不能当成三个完全独立的维度来解释。</li>
+<li><strong>评分与人均消费：中等偏弱正相关。</strong> 三项均值与人均消费的 Spearman 秩相关，在全量（含 0 元）下是 <strong>0.4114</strong>，只看人均消费 &gt;0 时是 <strong>0.3948</strong>；剔除默认评分组合且人均 &gt;0 后，Spearman 为 <strong>0.3978</strong>（Pearson 为 0.3347）。也就是说，贵一些的店平均评分确实略高一点，但远不到“价格决定口味”的程度。</li>
+<li><strong>评分与点评数：单调抬升比线性关系更明显。</strong> 剔除默认组合后，三项均值与点评数的 Spearman 秩相关达到 <strong>0.5101</strong>，但 Pearson 线性相关只有 <strong>0.2904</strong>。秩相关明显高于线性相关，说明高评分不是靠“点评每多一条就涨固定分数”，而是主要体现在<strong>跨档次的头部差异</strong>上：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>点评数区间</th>
+<th align="right">记录数</th>
+<th align="right">占全表比例（%）</th>
+<th align="right">人均&#x3D;0占比（%）</th>
+<th align="right">人均消费均值（仅&gt;0）</th>
+<th align="right">人均中位数（仅&gt;0）</th>
+<th align="right">三项评分均值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1～9</td>
+<td align="right">17,380</td>
+<td align="right">27.14</td>
+<td align="right">82.35</td>
+<td align="right">33.13</td>
+<td align="right">26</td>
+<td align="right">7.0932</td>
+</tr>
+<tr>
+<td>10～49</td>
+<td align="right">12,489</td>
+<td align="right">19.51</td>
+<td align="right">24.77</td>
+<td align="right">47.18</td>
+<td align="right">31</td>
+<td align="right">7.2434</td>
+</tr>
+<tr>
+<td>50～99</td>
+<td align="right">4,742</td>
+<td align="right">7.41</td>
+<td align="right">0.97</td>
+<td align="right">60.14</td>
+<td align="right">40</td>
+<td align="right">7.4135</td>
+</tr>
+<tr>
+<td>100～499</td>
+<td align="right">9,594</td>
+<td align="right">14.98</td>
+<td align="right">0.58</td>
+<td align="right">79.08</td>
+<td align="right">53.5</td>
+<td align="right">7.6422</td>
+</tr>
+<tr>
+<td>500 及以上</td>
+<td align="right">7,634</td>
+<td align="right">11.92</td>
+<td align="right">0.47</td>
+<td align="right">115.92</td>
+<td align="right">89</td>
+<td align="right">7.9501</td>
+</tr>
+</tbody></table>
+<p><em>注：本表未列入点评数为 0 的 12,189 条记录（其中 95.35% 即 11,622 条人均消费为 0）。</em></p>
+<p><img src="/images/shanghai-review-tier.svg" alt="点评数分层下的人均消费与评分变化"></p>
+<p>看分层表特别直观：当点评数从 <code>1～9</code> 跨到 <code>50～99</code> 时，“人均&#x3D;0”的比例从骇人的 <strong>82.35%</strong> 骤降到 <strong>0.97%</strong>——这就是为什么我说“0 元人均”主要是低热度&#x2F;无点评店铺的缺失占位，而不是真实价格。同时，从 1～9 条到 500 条以上，三项评分均值从 <strong>7.09</strong> 稳步升到 <strong>7.95</strong>，正人均中位数也从 <strong>26 元</strong>升到 <strong>89 元</strong>。高热度、高评分和较高客单价彼此伴随，但因为这是横截面快照数据，<strong>我们只能讲“相关”，绝不能反推因果</strong>（比如不能据此断言“涨价能提升评分”或“刷点评能提升评分”）。</p>
+<h2 id="七、高分低人均记录画像：644-条“三科-8-5-、人均不过百”"><a href="#七、高分低人均记录画像：644-条“三科-8-5-、人均不过百”" class="headerlink" title="七、高分低人均记录画像：644 条“三科 8.5+、人均不过百”"></a>七、高分低人均记录画像：644 条“三科 8.5+、人均不过百”</h2><p>虽然原表没有店名，没法直接给“探店榜单”，但我们可以用透明的规则筛出一份“潜力数据画像”。</p>
+<p>我设定的筛选条件是：</p>
+<ul>
+<li>排除默认评分组合 <code>(7.2, 7.1, 7.1)</code>；</li>
+<li>口味、环境、服务三项评分全部 <code>≥ 8.5</code>；</li>
+<li>点评数 <code>≥ 100</code>（排除只靠几条评价堆出来的偶然高分）；</li>
+<li>人均消费 <code>&gt; 0</code> 且 <code>≤ 100</code>。</li>
+</ul>
+<p>符合以上全部条件的记录，全表共有 <strong>644 条（约占 1.01%）</strong>。下面按“未四舍五入的三项均值降序 → 人均消费升序 → 点评数降序”取前 12 条（行号可直接在原表 Excel 里核对）：</p>
+<table>
+<thead>
+<tr>
+<th align="right">Excel行号</th>
+<th>类别（原值）</th>
+<th>行政区（原值）</th>
+<th align="right">点评数</th>
+<th align="right">口味</th>
+<th align="right">环境</th>
+<th align="right">服务</th>
+<th align="right">人均消费</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">42713</td>
+<td>料理</td>
+<td>普陀区</td>
+<td align="right">181</td>
+<td align="right">9.4</td>
+<td align="right">9.2</td>
+<td align="right">9.4</td>
+<td align="right">89</td>
+</tr>
+<tr>
+<td align="right">60651</td>
+<td>素菜</td>
+<td>松江区</td>
+<td align="right">333</td>
+<td align="right">9.2</td>
+<td align="right">9.3</td>
+<td align="right">9.3</td>
+<td align="right">29</td>
+</tr>
+<tr>
+<td align="right">59071</td>
+<td>川菜</td>
+<td>松江区</td>
+<td align="right">255</td>
+<td align="right">9.2</td>
+<td align="right">9.2</td>
+<td align="right">9.3</td>
+<td align="right">59</td>
+</tr>
+<tr>
+<td align="right">53157</td>
+<td>火锅</td>
+<td>闵行区</td>
+<td align="right">227</td>
+<td align="right">9.2</td>
+<td align="right">9.2</td>
+<td align="right">9.3</td>
+<td align="right">87</td>
+</tr>
+<tr>
+<td align="right">43661</td>
+<td>西餐</td>
+<td>长宁区</td>
+<td align="right">159</td>
+<td align="right">9.3</td>
+<td align="right">9</td>
+<td align="right">9.3</td>
+<td align="right">51</td>
+</tr>
+<tr>
+<td align="right">34655</td>
+<td>北菜</td>
+<td>徐汇区</td>
+<td align="right">273</td>
+<td align="right">9.1</td>
+<td align="right">9.2</td>
+<td align="right">9.3</td>
+<td align="right">60</td>
+</tr>
+<tr>
+<td align="right">40801</td>
+<td>火锅</td>
+<td>长宁区</td>
+<td align="right">124</td>
+<td align="right">9.2</td>
+<td align="right">9.2</td>
+<td align="right">9.2</td>
+<td align="right">78</td>
+</tr>
+<tr>
+<td align="right">31486</td>
+<td>西餐</td>
+<td>普陀区</td>
+<td align="right">198</td>
+<td align="right">9.3</td>
+<td align="right">9.1</td>
+<td align="right">9.2</td>
+<td align="right">79</td>
+</tr>
+<tr>
+<td align="right">50909</td>
+<td>西餐</td>
+<td>闵行区</td>
+<td align="right">122</td>
+<td align="right">9.2</td>
+<td align="right">9.2</td>
+<td align="right">9.2</td>
+<td align="right">85</td>
+</tr>
+<tr>
+<td align="right">24938</td>
+<td>西餐</td>
+<td>闸北区</td>
+<td align="right">814</td>
+<td align="right">9.1</td>
+<td align="right">9.2</td>
+<td align="right">9.3</td>
+<td align="right">87</td>
+</tr>
+<tr>
+<td align="right">21489</td>
+<td>烧烤</td>
+<td>宝山区</td>
+<td align="right">565</td>
+<td align="right">9.2</td>
+<td align="right">9.1</td>
+<td align="right">9.3</td>
+<td align="right">89</td>
+</tr>
+<tr>
+<td align="right">33342</td>
+<td>快餐</td>
+<td>闸北区</td>
+<td align="right">607</td>
+<td align="right">9.2</td>
+<td align="right">9.1</td>
+<td align="right">9.2</td>
+<td align="right">41</td>
+</tr>
+</tbody></table>
+<p>比如第 <strong>60651</strong> 行（松江，素菜，333 条点评，三项评分 9.2&#x2F;9.3&#x2F;9.3，人均只要 <strong>29 元</strong>）就是数据里非常典型的“高分低人均”记录；又如第 <strong>42713</strong> 行（普陀，料理，181 条点评，三项 9.4&#x2F;9.2&#x2F;9.4，人均 <strong>89 元</strong>）。</p>
+<p>不过要特别强调：由于原表缺少店名，<strong>如果你真的想去吃，务必先拿行号、类别和经纬度回原平台核对店名与营业状态</strong>——例如第 60651 行的坐标约为 <code>(121.1980592, 31.02503353)</code>。未经核实前，这份表只能叫“高分低人均数据画像”，不能当“放心闭眼冲的探店红榜”。</p>
+<h2 id="八、空间与其他清洗隐患：为什么连前-1000-行都不能随便抽？"><a href="#八、空间与其他清洗隐患：为什么连前-1000-行都不能随便抽？" class="headerlink" title="八、空间与其他清洗隐患：为什么连前 1000 行都不能随便抽？"></a>八、空间与其他清洗隐患：为什么连前 1000 行都不能随便抽？</h2><p>最后再说三个容易踩坑的技术细节：</p>
+<ol>
+<li><strong>坐标重复与离群</strong>：全表去重后的坐标对有 44,541 个，其中 **44.43% 的记录（28,446 行）**与其他记录共用同一个精确坐标（同一坐标最多对应 27 条记录）。这可能是同一商场里的多家店共用了楼宇坐标，没有店名就无法判断是否重复门店。此外，在样本数 ≥500 的行政区中，约有 <strong>3.76%</strong> 的经纬度偏离本区中位数超过 <code>0.15°</code>（例如个别标为“嘉定区”的记录经度到了 <code>121.926</code>），画图做空间分析前需要清洗离群点。</li>
+<li><strong>行顺序不是随机抽样！</strong> 数据大体是按经度从东向西分段排列的（第一行经度约 <code>121.968</code>，最后一行经度约 <code>120.880</code>）。如果有人图省事，直接取 Excel 前 1,000 行做“上海餐饮代表样本”，那基本是在分析浦东沿江一带的高经度区域，偏差会非常大。要抽样也必须先打乱或分层随机抽。</li>
+<li><strong>三项相同评分不等于重复行</strong>：全表有 11,643 条记录三项评分完全相等（比如三项都是 6.9、7.0），这既可能是默认初始分，也可能是低点评样本，不能简单地一刀切全删掉而不做说明。</li>
+</ol>
+<h2 id="九、动手复现：一套稳妥的清洗与统计口径（Python-pandas）"><a href="#九、动手复现：一套稳妥的清洗与统计口径（Python-pandas）" class="headerlink" title="九、动手复现：一套稳妥的清洗与统计口径（Python&#x2F;pandas）"></a>九、动手复现：一套稳妥的清洗与统计口径（Python&#x2F;pandas）</h2><p>如果你想自己用 Excel 或 Python 复核这篇文章的结论，关键是<strong>不要直接改原表，而是新增标记列、用筛选视图分开看口径</strong>。下面这段 pandas 代码展示了本文使用的核心口径：</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> pandas <span class="keyword">as</span> pd</span><br><span class="line"></span><br><span class="line">df = pd.<span class="title function_ invoke__">read_excel</span>(<span class="string">&quot;上海餐饮_清洗后.xlsx&quot;</span>, sheet_name=<span class="string">&quot;Sheet1&quot;</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment"># 1. 三项评分均值（派生列，不覆盖原列）</span></span><br><span class="line">score_cols = [<span class="string">&quot;口味&quot;</span>, <span class="string">&quot;环境&quot;</span>, <span class="string">&quot;服务&quot;</span>]</span><br><span class="line">df[<span class="string">&quot;三项均值&quot;</span>] = df[score_cols].<span class="title function_ invoke__">mean</span>(axis=<span class="number">1</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment"># 2. 把“0 元人均”视为疑似缺失（仅正人均参与消费均值/中位数计算）</span></span><br><span class="line">price_pos = df.<span class="property">lo</span>c[df[<span class="string">&quot;人均消费&quot;</span>] &gt; <span class="number">0</span>, <span class="string">&quot;人均消费&quot;</span>]</span><br><span class="line"></span><br><span class="line"><span class="comment"># 3. 标记疑似默认评分组合（不盲目全删，只单独分组对照）</span></span><br><span class="line">default_mask = (df[<span class="string">&quot;口味&quot;</span>] == <span class="number">7.2</span>) &amp; (df[<span class="string">&quot;环境&quot;</span>] == <span class="number">7.1</span>) &amp; (df[<span class="string">&quot;服务&quot;</span>] == <span class="number">7.1</span>)</span><br><span class="line">df[<span class="string">&quot;疑似默认分&quot;</span>] = default_mask</span><br><span class="line"></span><br><span class="line"><span class="built_in">print</span>(<span class="string">f&quot;总记录数: <span class="subst">&#123;<span class="built_in">len</span>(df)&#125;</span>&quot;</span>)</span><br><span class="line"><span class="built_in">print</span>(<span class="string">f&quot;正人均样本数: <span class="subst">&#123;<span class="built_in">len</span>(price_pos)&#125;</span>, 均值: <span class="subst">&#123;price_pos.mean():<span class="number">.2</span>f&#125;</span>, 中位数: <span class="subst">&#123;price_pos.median():<span class="number">.0</span>f&#125;</span>&quot;</span>)</span><br><span class="line"><span class="built_in">print</span>(<span class="string">f&quot;默认评分组合占比: <span class="subst">&#123;default_mask.mean():<span class="number">.2</span>%&#125;</span>&quot;</span>)</span><br><span class="line"><span class="built_in">print</span>(<span class="string">f&quot;剔除默认分后三项均值: <span class="subst">&#123;df.loc[~default_mask, <span class="string">&#x27;三项均值&#x27;</span>].mean():<span class="number">.4</span>f&#125;</span>&quot;</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment"># 4. 行政区对比：记录数、正人均均值/中位数分开聚合</span></span><br><span class="line">district_stats = (</span><br><span class="line">    df.<span class="title function_ invoke__">groupby</span>(<span class="string">&quot;行政区&quot;</span>)</span><br><span class="line">      .<span class="title function_ invoke__">agg</span>(记录数=(<span class="string">&quot;行政区&quot;</span>, <span class="string">&quot;size&quot;</span>),</span><br><span class="line">           平均点评数=(<span class="string">&quot;点评数&quot;</span>, <span class="string">&quot;mean&quot;</span>),</span><br><span class="line">           三项评分均值=(<span class="string">&quot;三项均值&quot;</span>, <span class="string">&quot;mean&quot;</span>))</span><br><span class="line">)</span><br><span class="line">price_by_district = df[df[<span class="string">&quot;人均消费&quot;</span>] &gt; <span class="number">0</span>].<span class="title function_ invoke__">groupby</span>(<span class="string">&quot;行政区&quot;</span>)[<span class="string">&quot;人均消费&quot;</span>].<span class="title function_ invoke__">agg</span>([<span class="string">&quot;mean&quot;</span>, <span class="string">&quot;median&quot;</span>])</span><br><span class="line">district_stats = district_stats.<span class="title function_ invoke__">join</span>(price_by_district).<span class="title function_ invoke__">sort_values</span>(<span class="string">&quot;记录数&quot;</span>, ascending=<span class="literal">False</span>)</span><br><span class="line"><span class="built_in">print</span>(district_stats.<span class="title function_ invoke__">round</span>(<span class="number">4</span>))</span><br></pre></td></tr></table></figure>
+
+<p>如果用 Excel 复现也很简单：选中 <code>G</code> 列（人均消费）筛选“大于 0”，再用 <code>SUBTOTAL</code> 或对筛选结果计算均值&#x2F;中位数；筛选默认分组合时，同时对 <code>D、E、F</code> 三列分别勾选 <code>7.2、7.1、7.1</code>，数一下是不是正好 <strong>13,026</strong> 行。</p>
+<h2 id="十、总结：这份数据教会我们的-6-件事"><a href="#十、总结：这份数据教会我们的-6-件事" class="headerlink" title="十、总结：这份数据教会我们的 6 件事"></a>十、总结：这份数据教会我们的 6 件事</h2><ol>
+<li><strong>“缺失值填 0”是最隐蔽的污染。</strong> 45.55% 的 0 元人均让整体均值从 71.21 元跌到 38.77 元，看到整数 0 先问一句“这是真实业务值还是占位符”。</li>
+<li><strong>均值之外一定要看分布和分位数。</strong> 黄浦均值 98 元、中位数 38 元，长尾高客单价拉高均值的故事在每个区都在发生。</li>
+<li><strong>“众数异常集中”是发现默认填充值的信号。</strong> 五分之一的记录精确落在 <code>(7.2, 7.1, 7.1)</code>，不做敏感性对照就容易把平台默认机制误读成市场口碑。</li>
+<li><strong>先检查标签口径再排名。</strong> 类别被截成末 2 字、卢湾闸北旧区名与新区并存、奉贤金山样本只有十几条——这些问题不解决，排行榜越精致越误导人。</li>
+<li><strong>高热度与高评分相伴，但不是因果。</strong> 点评数与评分的 Spearman 秩相关（约 0.51）高于与人均价格的相关（约 0.40），但横截面数据回答不了“谁先谁后、谁导致谁”。</li>
+<li><strong>承认数据不能回答什么，和算出均值同样重要。</strong> 没有店名就不编店名，没有日期就不谈趋势，没有随机抽样就不宣称代表全上海。守住边界，数据分析才真正有说服力。</li>
+</ol>
+<p><em>数据说明：本文全部分析基于本地工作簿《上海餐饮_清洗后.xlsx》（<code>Sheet1</code>，64,028 行 × 9 列）全量只读计算；原表未含店名、地址、采集日期等字段，文中所有行号均为包含表头在内的 Excel 实际行号，可自行打开原表核验。</em></p>
+
+                
+            </div>
+            <hr/>
+
+            
+
+    <div class="reprint" id="reprint-statement">
+        
+            <div class="reprint__author">
+                <span class="reprint-meta" style="font-weight: bold;">
+                    <i class="fas fa-user">
+                        文章作者:
+                    </i>
+                </span>
+                <span class="reprint-info">
+                    <a href="/about" rel="external nofollow noreferrer">王昱焜</a>
+                </span>
+            </div>
+            <div class="reprint__type">
+                <span class="reprint-meta" style="font-weight: bold;">
+                    <i class="fas fa-link">
+                        文章链接:
+                    </i>
+                </span>
+                <span class="reprint-info">
+                    <a href="https://3031291042-sudo.github.io/2026/12/26/shanghai-catering-data-analysis/">https://3031291042-sudo.github.io/2026/12/26/shanghai-catering-data-analysis/</a>
+                </span>
+            </div>
+            <div class="reprint__notice">
+                <span class="reprint-meta" style="font-weight: bold;">
+                    <i class="fas fa-copyright">
+                        版权声明:
+                    </i>
+                </span>
+                <span class="reprint-info">
+                    本博客所有文章除特別声明外，均采用
+                    <a href="https://creativecommons.org/licenses/by/4.0/deed.zh" rel="external nofollow noreferrer" target="_blank">CC BY 4.0</a>
+                    许可协议。转载请注明来源
+                    <a href="/about" target="_blank">王昱焜</a>
+                    !
+                </span>
+            </div>
+        
+    </div>
+
+    <script async defer>
+      document.addEventListener("copy", function (e) {
+        let toastHTML = '<span>复制成功，请遵循本文的转载规则</span><button class="btn-flat toast-action" onclick="navToReprintStatement()" style="font-size: smaller">查看</a>';
+        M.toast({html: toastHTML})
+      });
+
+      function navToReprintStatement() {
+        $("html, body").animate({scrollTop: $("#reprint-statement").offset().top - 80}, 800);
+      }
+    </script>
+
+
+
+            <div class="tag_share" style="display: block;">
+                <div class="post-meta__tag-list" style="display: inline-block;">
+                    
+                        <div class="article-tag">
+                            
+                                <a href="/tags/%E4%B8%8A%E6%B5%B7%E9%A4%90%E9%A5%AE/">
+                                    <span class="chip bg-color">上海餐饮</span>
+                                </a>
+                            
+                                <a href="/tags/%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/">
+                                    <span class="chip bg-color">数据分析</span>
+                                </a>
+                            
+                                <a href="/tags/%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97/">
+                                    <span class="chip bg-color">数据清洗</span>
+                                </a>
+                            
+                                <a href="/tags/Excel/">
+                                    <span class="chip bg-color">Excel</span>
+                                </a>
+                            
+                                <a href="/tags/%E6%B6%88%E8%B4%B9%E6%B4%9E%E5%AF%9F/">
+                                    <span class="chip bg-color">消费洞察</span>
+                                </a>
+                            
+                        </div>
+                    
+                </div>
+                <div class="post_share" style="zoom: 80%; width: fit-content; display: inline-block; float: right; margin: -0.15rem 0;">
+                    <link rel="stylesheet" type="text/css" href="/libs/share/css/share.min.css">
+<div id="article-share">
+
+    
+    <div class="social-share" data-sites="qq,qzone,weibo,wechat,douban" data-wechat-qrcode-helper="<p>微信扫一扫即可分享！</p>"></div>
+    <script src="/libs/share/js/social-share.min.js"></script>
+    
+
+    
+
+</div>
+
+                </div>
+            </div>
+            
+                <div id="reward">
+    <a href="#rewardModal" class="reward-link modal-trigger btn-floating btn-medium waves-effect waves-light red">赏</a>
+
+    <!-- Modal Structure -->
+    <div id="rewardModal" class="modal">
+        <div class="modal-content">
+            <a class="close modal-close"><i class="fas fa-times"></i></a>
+            <h4 class="reward-title">你的赏识是我前进的动力</h4>
+            <div class="reward-content">
+                <div class="reward-tabs">
+                    <ul class="tabs row">
+                        <li class="tab col s6 alipay-tab waves-effect waves-light"><a href="#alipay">支付宝</a></li>
+                        <li class="tab col s6 wechat-tab waves-effect waves-light"><a href="#wechat">微 信</a></li>
+                    </ul>
+                    <div id="alipay">
+                        <img src="/medias/reward/alipay.jpg" class="reward-img" alt="支付宝打赏二维码">
+                    </div>
+                    <div id="wechat">
+                        <img src="/medias/reward/wechat.png" class="reward-img" alt="微信打赏二维码">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    $(function () {
+        $('.tabs').tabs();
+    });
+</script>
+
+            
+        </div>
+    </div>
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+<article id="prenext-posts" class="prev-next articles">
+    <div class="row article-row">
+        
+        <div class="article col s12 m6" data-aos="fade-up">
+            <div class="article-badge left-badge text-color">
+                <i class="fas fa-chevron-left"></i>&nbsp;上一篇</div>
+            <div class="card">
+                <a href="/2026/12/26/chinese-partners-movie-review/">
+                    <div class="card-image">
+                        
+                        <img src="/medias/banner/1.jpg" class="responsive-img" alt="《中国合伙人》观后感：大学生创业，靠的不只是热血">
+                        
+                        <span class="card-title">《中国合伙人》观后感：大学生创业，靠的不只是热血</span>
+                    </div>
+                </a>
+                <div class="card-content article-content">
+                    <div class="summary block-with-text">
+                        
+                            从成东青、孟晓骏、王阳的大学友谊与“新梦想”创业历程出发，聊聊大学生创业里的热爱、合伙人的边界、知识产权与规则意识，以及热血背后更需要冷静思考的问题。
+                        
+                    </div>
+                    <div class="publish-info">
+                        <span class="publish-date">
+                            <i class="far fa-clock fa-fw icon-date"></i>2026-12-26
+                        </span>
+                        <span class="publish-author">
+                            
+                            <i class="fas fa-bookmark fa-fw icon-category"></i>
+                            
+                            <a href="/categories/%E7%94%B5%E5%BD%B1%E8%A7%82%E5%90%8E%E6%84%9F/" class="post-category">
+                                    电影观后感
+                                </a>
+                            
+                            
+                        </span>
+                    </div>
+                </div>
+                
+                <div class="card-action article-tags">
+                    
+                    <a href="/tags/%E4%B8%AD%E5%9B%BD%E5%90%88%E4%BC%99%E4%BA%BA/">
+                        <span class="chip bg-color">中国合伙人</span>
+                    </a>
+                    
+                    <a href="/tags/%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%88%9B%E4%B8%9A/">
+                        <span class="chip bg-color">大学生创业</span>
+                    </a>
+                    
+                    <a href="/tags/%E5%8A%B1%E5%BF%97%E7%94%B5%E5%BD%B1/">
+                        <span class="chip bg-color">励志电影</span>
+                    </a>
+                    
+                    <a href="/tags/%E5%88%9B%E4%B8%9A%E6%80%9D%E8%80%83/">
+                        <span class="chip bg-color">创业思考</span>
+                    </a>
+                    
+                    <a href="/tags/%E7%94%B5%E5%BD%B1%E8%A7%82%E5%90%8E%E6%84%9F/">
+                        <span class="chip bg-color">电影观后感</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+        </div>
+        
+        
+        <div class="article col s12 m6" data-aos="fade-up">
+            <div class="article-badge right-badge text-color">
+                本篇&nbsp;<i class="far fa-dot-circle"></i>
+            </div>
+            <div class="card">
+                <a href="/2026/12/26/shanghai-catering-data-analysis/">
+                    <div class="card-image">
+                        
+                        <img src="/medias/banner/2.jpg" class="responsive-img" alt="64,028 条上海餐饮数据复盘：45% 的“0 元人均”与五分之一“模板评分”背后">
+                        
+                        <span class="card-title">64,028 条上海餐饮数据复盘：45% 的“0 元人均”与五分之一“模板评分”背后</span>
+                    </div>
+                </a>
+                <div class="card-content article-content">
+                    <div class="summary block-with-text">
+                        
+                            对《上海餐饮_清洗后.xlsx》全部 64,028 行数据做一次完整复盘：为什么近半数门店人均显示 0 元？为什么五分之一的评分恰好是 7.2/7.1/7.1？剔除口径陷阱后，上海餐饮样本的真实画像是什么？
+                        
+                    </div>
+                    <div class="publish-info">
+                            <span class="publish-date">
+                                <i class="far fa-clock fa-fw icon-date"></i>2026-12-26
+                            </span>
+                        <span class="publish-author">
+                            
+                            <i class="fas fa-bookmark fa-fw icon-category"></i>
+                            
+                            <a href="/categories/%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/" class="post-category">
+                                    数据分析
+                                </a>
+                            
+                            
+                        </span>
+                    </div>
+                </div>
+
+                
+                <div class="card-action article-tags">
+                    
+                    <a href="/tags/%E4%B8%8A%E6%B5%B7%E9%A4%90%E9%A5%AE/">
+                        <span class="chip bg-color">上海餐饮</span>
+                    </a>
+                    
+                    <a href="/tags/%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/">
+                        <span class="chip bg-color">数据分析</span>
+                    </a>
+                    
+                    <a href="/tags/%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97/">
+                        <span class="chip bg-color">数据清洗</span>
+                    </a>
+                    
+                    <a href="/tags/Excel/">
+                        <span class="chip bg-color">Excel</span>
+                    </a>
+                    
+                    <a href="/tags/%E6%B6%88%E8%B4%B9%E6%B4%9E%E5%AF%9F/">
+                        <span class="chip bg-color">消费洞察</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+        </div>
+        
+    </div>
+</article>
+
+</div>
+
+
+
+<!-- 代码块功能依赖 -->
+<script type="text/javascript" src="/libs/codeBlock/codeBlockFuction.js"></script>
+
+
+
+<!-- 代码语言 -->
+
+<script type="text/javascript" src="/libs/codeBlock/codeLang.js"></script>
+
+
+<!-- 代码块复制 -->
+
+<script type="text/javascript" src="/libs/codeBlock/codeCopy.js"></script>
+
+
+<!-- 代码块收缩 -->
+
+<script type="text/javascript" src="/libs/codeBlock/codeShrink.js"></script>
+
+
+
+    </div>
+    <div id="toc-aside" class="expanded col l3 hide-on-med-and-down">
+        <div class="toc-widget card" style="background-color: white;">
+            <div class="toc-title"><i class="far fa-list-alt"></i>&nbsp;&nbsp;目录</div>
+            <div id="toc-content"></div>
+        </div>
+    </div>
+</div>
+
+<!-- TOC 悬浮按钮. -->
+
+<div id="floating-toc-btn" class="hide-on-med-and-down">
+    <a class="btn-floating btn-large bg-color">
+        <i class="fas fa-list-ul"></i>
+    </a>
+</div>
+
+
+<script src="/libs/tocbot/tocbot.min.js"></script>
+<script>
+    $(function () {
+        tocbot.init({
+            tocSelector: '#toc-content',
+            contentSelector: '#articleContent',
+            headingsOffset: -($(window).height() * 0.4 - 45),
+            collapseDepth: Number('0'),
+            headingSelector: 'h2, h3, h4'
+        });
+
+        // Set scroll toc fixed.
+        let tocHeight = parseInt($(window).height() * 0.4 - 64);
+        let $tocWidget = $('.toc-widget');
+        $(window).scroll(function () {
+            let scroll = $(window).scrollTop();
+            /* add post toc fixed. */
+            if (scroll > tocHeight) {
+                $tocWidget.addClass('toc-fixed');
+            } else {
+                $tocWidget.removeClass('toc-fixed');
+            }
+        });
+
+        
+        /* 修复文章卡片 div 的宽度. */
+        let fixPostCardWidth = function (srcId, targetId) {
+            let srcDiv = $('#' + srcId);
+            if (srcDiv.length === 0) {
+                return;
+            }
+
+            let w = srcDiv.width();
+            if (w >= 450) {
+                w = w + 21;
+            } else if (w >= 350 && w < 450) {
+                w = w + 18;
+            } else if (w >= 300 && w < 350) {
+                w = w + 16;
+            } else {
+                w = w + 14;
+            }
+            $('#' + targetId).width(w);
+        };
+
+        // 切换TOC目录展开收缩的相关操作.
+        const expandedClass = 'expanded';
+        let $tocAside = $('#toc-aside');
+        let $mainContent = $('#main-content');
+        $('#floating-toc-btn .btn-floating').click(function () {
+            if ($tocAside.hasClass(expandedClass)) {
+                $tocAside.removeClass(expandedClass).hide();
+                $mainContent.removeClass('l9');
+            } else {
+                $tocAside.addClass(expandedClass).show();
+                $mainContent.addClass('l9');
+            }
+            fixPostCardWidth('artDetail', 'prenext-posts');
+        });
+        
+    });
+</script>
+
+    
+
+</main>
+
+
+
+
+    <footer class="page-footer bg-color">
+    
+
+    <div class="container row center-align"
+         style="margin-bottom: 15px !important;">
+        <div class="col s12 m8 l8 copy-right">
+            Copyright&nbsp;&copy;
+            
+                <span id="year">2026</span>
+            
+            <a href="/about" target="_blank">王昱焜</a>
+            |&nbsp;Powered by&nbsp;<a href="https://hexo.io/" target="_blank">Hexo</a>
+            |&nbsp;Theme&nbsp;<a href="https://github.com/blinkfox/hexo-theme-matery" target="_blank">Matery</a>
+            
+            <br>
+            
+            
+            
+                
+            
+            
+                <span id="busuanzi_container_site_pv">
+                &nbsp;|&nbsp;<i class="far fa-eye"></i>&nbsp;总访问量:&nbsp;
+                    <span id="busuanzi_value_site_pv" class="white-color"></span>
+            </span>
+            
+            
+                <span id="busuanzi_container_site_uv">
+                &nbsp;|&nbsp;<i class="fas fa-users"></i>&nbsp;总访问人数:&nbsp;
+                    <span id="busuanzi_value_site_uv" class="white-color"></span>
+            </span>
+            
+            <br>
+
+            <!-- 运行天数提醒. -->
+            
+                <span id="sitetime"> Loading ...</span>
+                <script>
+                    var calcSiteTime = function () {
+                        var seconds = 1000;
+                        var minutes = seconds * 60;
+                        var hours = minutes * 60;
+                        var days = hours * 24;
+                        var years = days * 365;
+                        var today = new Date();
+                        var startYear = "2026";
+                        var startMonth = "12";
+                        var startDate = "26";
+                        var startHour = "0";
+                        var startMinute = "0";
+                        var startSecond = "0";
+                        var todayYear = today.getFullYear();
+                        var todayMonth = today.getMonth() + 1;
+                        var todayDate = today.getDate();
+                        var todayHour = today.getHours();
+                        var todayMinute = today.getMinutes();
+                        var todaySecond = today.getSeconds();
+                        var t1 = Date.UTC(startYear, startMonth, startDate, startHour, startMinute, startSecond);
+                        var t2 = Date.UTC(todayYear, todayMonth, todayDate, todayHour, todayMinute, todaySecond);
+                        var diff = t2 - t1;
+                        var diffYears = Math.floor(diff / years);
+                        var diffDays = Math.floor((diff / days) - diffYears * 365);
+
+                        // 区分是否有年份.
+                        var language = 'zh-CN';
+                        if (startYear === String(todayYear)) {
+                            document.getElementById("year").innerHTML = todayYear;
+                            var daysTip = 'This site has been running for ' + diffDays + ' days';
+                            if (language === 'zh-CN') {
+                                daysTip = '本站已运行 ' + diffDays + ' 天';
+                            } else if (language === 'zh-HK') {
+                                daysTip = '本站已運行 ' + diffDays + ' 天';
+                            }
+                            document.getElementById("sitetime").innerHTML = daysTip;
+                        } else {
+                            document.getElementById("year").innerHTML = startYear + " - " + todayYear;
+                            var yearsAndDaysTip = 'This site has been running for ' + diffYears + ' years and '
+                                + diffDays + ' days';
+                            if (language === 'zh-CN') {
+                                yearsAndDaysTip = '本站已运行 ' + diffYears + ' 年 ' + diffDays + ' 天';
+                            } else if (language === 'zh-HK') {
+                                yearsAndDaysTip = '本站已運行 ' + diffYears + ' 年 ' + diffDays + ' 天';
+                            }
+                            document.getElementById("sitetime").innerHTML = yearsAndDaysTip;
+                        }
+                    }
+
+                    calcSiteTime();
+                </script>
+            
+            <br>
+            
+        </div>
+        <div class="col s12 m4 l4 social-link social-statis">
+    <a href="https://github.com/3031291042-sudo" class="tooltipped" target="_blank" data-tooltip="访问我的GitHub" data-position="top" data-delay="50">
+        <i class="fab fa-github"></i>
+    </a>
+
+
+
+
+
+
+
+
+
+    <a href="tencent://AddContact/?fromId=50&fromSubId=1&subcmd=all&uin=1181062873" class="tooltipped" target="_blank" data-tooltip="QQ联系我: 1181062873" data-position="top" data-delay="50">
+        <i class="fab fa-qq"></i>
+    </a>
+
+
+
+
+
+
+
+    <a href="/atom.xml" class="tooltipped" target="_blank" data-tooltip="RSS 订阅" data-position="top" data-delay="50">
+        <i class="fas fa-rss"></i>
+    </a>
+
+</div>
+    </div>
+</footer>
+
+<div class="progress-bar"></div>
+
+
+    <!-- 搜索遮罩框 -->
+<div id="searchModal" class="modal">
+    <div class="modal-content">
+        <div class="search-header">
+            <span class="title"><i class="fas fa-search"></i>&nbsp;&nbsp;搜索</span>
+            <input type="search" id="searchInput" name="s" placeholder="请输入搜索的关键字"
+                   class="search-input">
+        </div>
+        <div id="searchResult"></div>
+    </div>
+</div>
+
+<script type="text/javascript">
+$(function () {
+    var searchFunc = function (path, search_id, content_id) {
+        'use strict';
+        $.ajax({
+            url: path,
+            dataType: "xml",
+            success: function (xmlResponse) {
+                // get the contents from search data
+                var datas = $("entry", xmlResponse).map(function () {
+                    return {
+                        title: $("title", this).text(),
+                        content: $("content", this).text(),
+                        url: $("url", this).text()
+                    };
+                }).get();
+                var $input = document.getElementById(search_id);
+                var $resultContent = document.getElementById(content_id);
+                $input.addEventListener('input', function () {
+                    var str = '<ul class=\"search-result-list\">';
+                    var keywords = this.value.trim().toLowerCase().split(/[\s\-]+/);
+                    $resultContent.innerHTML = "";
+                    if (this.value.trim().length <= 0) {
+                        return;
+                    }
+                    // perform local searching
+                    datas.forEach(function (data) {
+                        var isMatch = true;
+                        var data_title = data.title.trim().toLowerCase();
+                        var data_content = data.content.trim().replace(/<[^>]+>/g, "").toLowerCase();
+                        var data_url = data.url;
+                        data_url = data_url.indexOf('/') === 0 ? data.url : '/' + data_url;
+                        var index_title = -1;
+                        var index_content = -1;
+                        var first_occur = -1;
+                        // only match artiles with not empty titles and contents
+                        if (data_title !== '' && data_content !== '') {
+                            keywords.forEach(function (keyword, i) {
+                                index_title = data_title.indexOf(keyword);
+                                index_content = data_content.indexOf(keyword);
+                                if (index_title < 0 && index_content < 0) {
+                                    isMatch = false;
+                                } else {
+                                    if (index_content < 0) {
+                                        index_content = 0;
+                                    }
+                                    if (i === 0) {
+                                        first_occur = index_content;
+                                    }
+                                }
+                            });
+                        }
+                        // show search results
+                        if (isMatch) {
+                            str += "<li><a href='" + data_url + "' class='search-result-title'>" + data_title + "</a>";
+                            var content = data.content.trim().replace(/<[^>]+>/g, "");
+                            if (first_occur >= 0) {
+                                // cut out 100 characters
+                                var start = first_occur - 20;
+                                var end = first_occur + 80;
+                                if (start < 0) {
+                                    start = 0;
+                                }
+                                if (start === 0) {
+                                    end = 100;
+                                }
+                                if (end > content.length) {
+                                    end = content.length;
+                                }
+                                var match_content = content.substr(start, end);
+                                // highlight all keywords
+                                keywords.forEach(function (keyword) {
+                                    var regS = new RegExp(keyword, "gi");
+                                    match_content = match_content.replace(regS, "<em class=\"search-keyword\">" + keyword + "</em>");
+                                });
+
+                                str += "<p class=\"search-result\">" + match_content + "...</p>"
+                            }
+                            str += "</li>";
+                        }
+                    });
+                    str += "</ul>";
+                    $resultContent.innerHTML = str;
+                });
+            }
+        });
+    };
+
+    searchFunc('/search.xml', 'searchInput', 'searchResult');
+});
+</script>
+
+    <!-- 白天和黑夜主题 -->
+<div class="stars-con">
+    <div id="stars"></div>
+    <div id="stars2"></div>
+    <div id="stars3"></div>  
+</div>
+
+<script>
+    function switchNightMode() {
+        $('<div class="Cuteen_DarkSky"><div class="Cuteen_DarkPlanet"></div></div>').appendTo($('body')),
+        setTimeout(function () {
+            $('body').hasClass('DarkMode') 
+            ? ($('body').removeClass('DarkMode'), localStorage.setItem('isDark', '0'), $('#sum-moon-icon').removeClass("fa-sun").addClass('fa-moon')) 
+            : ($('body').addClass('DarkMode'), localStorage.setItem('isDark', '1'), $('#sum-moon-icon').addClass("fa-sun").removeClass('fa-moon')),
+            
+            setTimeout(function () {
+            $('.Cuteen_DarkSky').fadeOut(1e3, function () {
+                $(this).remove()
+            })
+            }, 2e3)
+        })
+    }
+</script>
+
+    <!-- 回到顶部按钮 -->
+<div id="backTop" class="top-scroll">
+    <a class="btn-floating btn-large waves-effect waves-light" href="#!">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+</div>
+
+
+    <script src="/libs/materialize/materialize.min.js"></script>
+    <script src="/libs/masonry/masonry.pkgd.min.js"></script>
+    <script src="/libs/aos/aos.js"></script>
+    <script src="/libs/scrollprogress/scrollProgress.min.js"></script>
+    <script src="/libs/lightGallery/js/lightgallery-all.min.js"></script>
+    <script src="/js/matery.js"></script>
+
+    
+
+    
+    
+    
+
+    <!-- 雪花特效 -->
+    
+
+    <!-- 鼠标星星特效 -->
+    
+
+     
+        <script src="https://ssl.captcha.qq.com/TCaptcha.js"></script>
+        <script src="/libs/others/TencentCaptcha.js"></script>
+        <button id="TencentCaptcha" data-appid="xxxxxxxxxx" data-cbfn="callback" type="button" hidden></button>
+    
+
+    <!-- Baidu Analytics -->
+
+    <!-- Baidu Push -->
+
+<script>
+    (function () {
+        var bp = document.createElement('script');
+        var curProtocol = window.location.protocol.split(':')[0];
+        if (curProtocol === 'https') {
+            bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
+        } else {
+            bp.src = 'http://push.zhanzhang.baidu.com/push.js';
+        }
+        var s = document.getElementsByTagName("script")[0];
+        s.parentNode.insertBefore(bp, s);
+    })();
+</script>
+
+    
+    <script src="/libs/others/clicklove.js" async="async"></script>
+    
+    
+    <script async src="/libs/others/busuanzi.pure.mini.js"></script>
+    
+
+    
+
+    
+
+    <!--腾讯兔小巢-->
+    
+    
+
+    
+
+    
+
+    
+    <script src="/libs/instantpage/instantpage.js" type="module"></script>
+    
+
+</body>
+
+</html>
