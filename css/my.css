@@ -1,1 +1,154 @@
-/* Here is your custom css styles. */
+/* 王昱焜博客自定义样式（在主题样式之后加载） */
+
+/* 首页横幅收紧凑，使标题、副标题、背景、导航与下方作者信息、文章列表同屏可见 */
+.index-cover,
+.carousel.carousel-slider.index-cover {
+  height: 330px !important;
+}
+.index-cover .carousel-item,
+.index-cover .carousel-item.about-cover,
+.index-cover .bg-cover {
+  height: 330px !important;
+}
+.index-cover .carousel-item > .container {
+  padding-top: 150px !important;
+  box-sizing: border-box;
+}
+.index-cover .bg-cover .title {
+  font-size: 2.8rem !important;
+  line-height: 1.25 !important;
+  margin-bottom: 14px !important;
+  white-space: nowrap !important;
+}
+.index-cover .bg-cover .description {
+  font-size: 1.15rem !important;
+  line-height: 1.4 !important;
+}
+.index-cover .cover-btns,
+.index-cover .cover-social-link {
+  display: none !important;
+}
+
+/* 首页作者名片条 */
+.home-author-wrap {
+  margin-top: 18px;
+  margin-bottom: 4px;
+}
+.home-author-card {
+  margin: 0.3rem 0 0.8rem 0;
+  border-radius: 6px;
+}
+.home-author-body {
+  display: flex;
+  align-items: center;
+  padding: 14px 20px !important;
+}
+.home-author-left {
+  flex: 0 0 auto;
+  margin-right: 18px;
+}
+.home-author-avatar {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  border: 3px solid #ede7f6;
+  box-shadow: 0 2px 8px rgba(94, 53, 177, 0.22);
+  display: block;
+}
+.home-author-info {
+  flex: 1 1 auto;
+  line-height: 1.5;
+}
+.home-author-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #4527a0;
+  margin-bottom: 4px;
+}
+.home-author-bio {
+  font-size: 13px;
+  color: #455a64;
+  margin-bottom: 6px;
+}
+.home-author-meta {
+  font-size: 12px;
+  color: #607d8b;
+}
+.home-author-meta span {
+  margin-right: 14px;
+}
+.home-author-meta a {
+  color: #5e35b1;
+  font-weight: 600;
+  margin-left: 6px;
+}
+
+/* 首页文章列表卡片紧凑展示 */
+.articles {
+  margin-top: 8px !important;
+}
+.articles .article .card-image img {
+  height: 125px !important;
+  object-fit: cover !important;
+}
+.articles .article .card-title {
+  font-size: 15px !important;
+  line-height: 1.35 !important;
+}
+.articles .article .card-content.article-content {
+  padding: 10px 12px !important;
+}
+.articles .article .summary.block-with-text {
+  font-size: 12px !important;
+  line-height: 1.45 !important;
+  -webkit-line-clamp: 2 !important;
+  max-height: 36px !important;
+}
+.articles .article .publish-info {
+  margin-top: 6px !important;
+  font-size: 12px !important;
+}
+.articles .article .card-action.article-tags {
+  padding: 6px 10px !important;
+}
+.articles .article .card-action .chip {
+  font-size: 11px !important;
+  height: 20px !important;
+  line-height: 20px !important;
+  padding: 0 6px !important;
+  margin: 1px 3px 1px 0 !important;
+}
+
+/* 数据清洗博文中的前后 50 行原生表格：紧凑、不折行、清晰可辨 */
+.data-sample-table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  font-size: 11.5px !important;
+  margin: 10px 0 14px !important;
+  table-layout: auto !important;
+}
+.data-sample-table thead th {
+  background-color: #ede7f6 !important;
+  color: #311b92 !important;
+  font-weight: 700 !important;
+  padding: 5px 4px !important;
+  border: 1px solid #b39ddb !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+}
+.data-sample-table tbody td {
+  padding: 3px 4px !important;
+  border: 1px solid #e0e0e0 !important;
+  text-align: center !important;
+  line-height: 1.3 !important;
+  white-space: nowrap !important;
+  background-color: #ffffff;
+}
+.data-sample-table tbody tr:nth-child(even) td {
+  background-color: #fafafa;
+}
+.data-sample-table tbody td.cell-changed {
+  background-color: #fff3cd !important;
+  color: #b45309 !important;
+  font-weight: 700 !important;
+}

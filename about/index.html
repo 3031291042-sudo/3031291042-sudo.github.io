@@ -4,8 +4,8 @@
 
 <head>
     <meta charset="utf-8">
-    <meta name="keywords" content="关于我, 王昱焜,电影观后感,奇迹笨小孩,中国合伙人,创业励志,上海餐饮,数据分析,Hexo">
-    <meta name="description" content="记录电影观后感、创业思考与数据分析实践的个人博客">
+    <meta name="keywords" content="关于我, 王昱焜,劳动纪实,奇迹笨小孩,乐业中国,Python数据清洗,上海餐饮,Hexo">
+    <meta name="description" content="王昱焜的个人劳动纪实博客：记录观影感悟、普通劳动者的故事与 Python 数据清洗实践">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
     <meta name="renderer" content="webkit|ie-stand|ie-comp">
@@ -149,7 +149,7 @@
         <div class="logo-name">王昱焜的博客</div>
         <div class="logo-desc">
             
-            记录电影观后感、创业思考与数据分析实践的个人博客
+            王昱焜的个人劳动纪实博客：记录观影感悟、普通劳动者的故事与 Python 数据清洗实践
             
         </div>
     </div>
@@ -312,21 +312,13 @@
                     var typed = new Typed("#subtitle", {
                         strings: [ 
                             
-                                "从来没有真正的绝境, 只有心灵的迷途",
-                            
-                                "Never really desperate, only the lost of the soul",
-                            
-                                "认真生活，用力成长",
-                            
-                                "把热爱写进文字，把思考留在时光里",
-                            
-                                "每一个平凡的努力，都值得被认真看见",
+                                "记录劳动故事、光影感动与数据思考",
                             
                         ],
-                        startDelay: 300,
-                        typeSpeed: 100,
-                        loop: true,
-                        backSpeed: 50,
+                        startDelay: 100,
+                        typeSpeed: 35,
+                        loop: false,
+                        backSpeed: 30,
                         showCursor: true
                     });
                 </script>
@@ -386,7 +378,7 @@
                     <div class="col s12 m12 l4">
                         <div class="profile center-align">
                             <div class="avatar">
-                                <img src="/medias/avatar.jpg" alt="王昱焜"
+                                <img src="/medias/avatar.svg" alt="王昱焜"
                                      class="circle responsive-img avatar-img">
                             </div>
                             <div class="author">
@@ -577,7 +569,7 @@
                 type: 'pie',
                 radius: '50%',
                 color: ['#6772e5', '#ff9e0f', '#fa755a', '#3ecf8e', '#82d3f4', '#ab47bc', '#525f7f', '#f51c47', '#26A69A'],
-                data: [{"name":"电影观后感","value":2},{"name":"数据分析","value":1}],
+                data: [{"name":"电影观后感","value":2},{"name":"数据清洗","value":1}],
                 itemStyle: {
                     emphasis: {
                         shadowBlur: 10,
@@ -601,7 +593,7 @@
         xAxis: [
             {
                 type: 'category',
-                data: ["电影观后感","中国合伙人","大学生创业","励志电影","创业思考","上海餐饮","数据分析","数据清洗","Excel","消费洞察"]
+                data: ["观影记录","乐业中国","乐业中国第二季","劳动者","职业选择","奇迹笨小孩","亲情","劳动精神","易烊千玺","Python"]
             }
         ],
         yAxis: [
@@ -662,7 +654,7 @@
     
 
     <div class="container row center-align"
-         style="margin-bottom: 15px !important;">
+         style="margin-bottom: 0px !important;">
         <div class="col s12 m8 l8 copy-right">
             Copyright&nbsp;&copy;
             
@@ -693,60 +685,6 @@
             <br>
 
             <!-- 运行天数提醒. -->
-            
-                <span id="sitetime"> Loading ...</span>
-                <script>
-                    var calcSiteTime = function () {
-                        var seconds = 1000;
-                        var minutes = seconds * 60;
-                        var hours = minutes * 60;
-                        var days = hours * 24;
-                        var years = days * 365;
-                        var today = new Date();
-                        var startYear = "2026";
-                        var startMonth = "12";
-                        var startDate = "26";
-                        var startHour = "0";
-                        var startMinute = "0";
-                        var startSecond = "0";
-                        var todayYear = today.getFullYear();
-                        var todayMonth = today.getMonth() + 1;
-                        var todayDate = today.getDate();
-                        var todayHour = today.getHours();
-                        var todayMinute = today.getMinutes();
-                        var todaySecond = today.getSeconds();
-                        var t1 = Date.UTC(startYear, startMonth, startDate, startHour, startMinute, startSecond);
-                        var t2 = Date.UTC(todayYear, todayMonth, todayDate, todayHour, todayMinute, todaySecond);
-                        var diff = t2 - t1;
-                        var diffYears = Math.floor(diff / years);
-                        var diffDays = Math.floor((diff / days) - diffYears * 365);
-
-                        // 区分是否有年份.
-                        var language = 'zh-CN';
-                        if (startYear === String(todayYear)) {
-                            document.getElementById("year").innerHTML = todayYear;
-                            var daysTip = 'This site has been running for ' + diffDays + ' days';
-                            if (language === 'zh-CN') {
-                                daysTip = '本站已运行 ' + diffDays + ' 天';
-                            } else if (language === 'zh-HK') {
-                                daysTip = '本站已運行 ' + diffDays + ' 天';
-                            }
-                            document.getElementById("sitetime").innerHTML = daysTip;
-                        } else {
-                            document.getElementById("year").innerHTML = startYear + " - " + todayYear;
-                            var yearsAndDaysTip = 'This site has been running for ' + diffYears + ' years and '
-                                + diffDays + ' days';
-                            if (language === 'zh-CN') {
-                                yearsAndDaysTip = '本站已运行 ' + diffYears + ' 年 ' + diffDays + ' 天';
-                            } else if (language === 'zh-HK') {
-                                yearsAndDaysTip = '本站已運行 ' + diffYears + ' 年 ' + diffDays + ' 天';
-                            }
-                            document.getElementById("sitetime").innerHTML = yearsAndDaysTip;
-                        }
-                    }
-
-                    calcSiteTime();
-                </script>
             
             <br>
             
